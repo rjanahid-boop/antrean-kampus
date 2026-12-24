@@ -1,5 +1,5 @@
 # antrean-kampus
-Status: profil anggota lengkap, diperbarui raymcfly
+Status: profil anggota lengkap, diperbarui rjanah1 dan raymcfly
 
 Proyek TI3510 - Dasar-Dasar DevOps dan Otomasi
 # Layanan Antrean Kampus
