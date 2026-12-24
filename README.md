@@ -1,5 +1,5 @@
 # antrean-kampus
-Status: profil anggota lengkap, diperbarui renyarr
+Status: profil anggota lengkap, diperbarui bersama tim (rjanah1, renyarr)
 
 Proyek TI3510 - Dasar-Dasar DevOps dan Otomasi
 # Layanan Antrean Kampus
