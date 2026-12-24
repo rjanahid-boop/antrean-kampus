@@ -1,4 +1,6 @@
 # antrean-kampus
+Status: kerangka awal
+
 Proyek TI3510 - Dasar-Dasar DevOps dan Otomasi
 # Layanan Antrean Kampus
 
