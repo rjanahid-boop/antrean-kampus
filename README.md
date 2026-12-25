@@ -1,8 +1,5 @@
 # antrean-kampus
-docs/status-biiru
-Status: profil anggota lengkap, diperbarui oleh rjanah1 dan biiru
-Status: profil anggota lengkap, diperbarui oleh  rjanah1 dan raymcfly
-main
+Status: profil anggota lengkap, diperbarui bersama tim (rjanah1, biiru, raymcfly, renyarr)
 
 Proyek TI3510 - Dasar-Dasar DevOps dan Otomasi
 # Layanan Antrean Kampus
