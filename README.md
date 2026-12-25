@@ -1,9 +1,11 @@
 # antrean-kampus
+docs/status-biiru
 Status: profil anggota lengkap, diperbarui oleh rjanah1 dan biiru
+Status: profil anggota lengkap, diperbarui oleh  rjanah1 dan raymcfly
+main
 
 Proyek TI3510 - Dasar-Dasar DevOps dan Otomasi
 # Layanan Antrean Kampus
-
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi.
 
 ## Apa Ini
